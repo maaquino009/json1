@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "nombre": "Martillo de carpintero",
+    "descripcion": "Martillo de acero con mango de madera.",
+    "existencia": 25,
+    "precio": 45.50,
+    "imagen": "img/martillo.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Destornillador Phillips",
+    "descripcion": "Punta magnética y mango ergonómico.",
+    "existencia": 50,
+    "precio": 22.75,
+    "imagen": "img/destonillador.jpeg"
+  }
+  ,
+  {
+    "id": 3,
+    "nombre": "Taladro eléctrico",
+    "descripcion": "Taladro de 600W con velocidad variable.",
+    "existencia": 15,
+    "precio": 350.00,
+    "imagen": "img/taladro.jpeg"
+  },
+  {
+    "id": 4,
+    "nombre": "Cinta métrica",
+    "descripcion": "Cinta de 5 metros con bloqueo automático.",
+    "existencia": 40,
+    "precio": 18.90,
+    "imagen": "img/cinta_metrica.jpeg"
+  },
+  {
+    "id": 5,
+    "nombre": "Llave ajustable",
+    "descripcion": "Llave de acero inoxidable de 12 pulgadas.",
+    "existencia": 30,
+    "precio": 60.00,
+    "imagen": "img/llave_ajustable.jpeg"
+  }
+]
